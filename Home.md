@@ -366,3 +366,137 @@
                 <p>字典树、并查集、高级搜索、红黑树、AVL树<br>
                     位运算、布隆过滤器、LRU缓存</p>
             </div>
+<style type="text/css" class="markdown-style">
+                /**
+         * Prism Monokai theme
+         */
+                code[class*="language-"],
+                pre[class*="language-"] {
+                    color: #f8f8f2;
+                    text-shadow: 0 1px rgba(0, 0, 0, 0.3);
+                    font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+                    direction: ltr;
+                    text-align: left;
+                    white-space: pre;
+                    word-spacing: normal;
+                    word-break: normal;
+                    word-wrap: normal;
+                    line-height: 1.5;
+                    font-size: 14px;
+                    -moz-tab-size: 4;
+                    -o-tab-size: 4;
+                    tab-size: 4;
+
+                    -webkit-hyphens: none;
+                    -moz-hyphens: none;
+                    -ms-hyphens: none;
+                    hyphens: none;
+                }
+
+                code[class*="language-"] .hljs-ln-numbers {
+                    text-align: center;
+                    padding-right: 5px;
+                    border-right: 1px solid #778090;
+                    user-select: none;
+                    color: #778090;
+                }
+
+                code[class*="language-"] .hljs-ln-code {
+                    padding-left: 12px;
+                }
+
+                code[class*="language-"] table.hljs-ln {
+                    border-collapse: collapse;
+                }
+
+                pre[class*="language-"] {
+                    padding: 1em;
+                    margin: .5em 0;
+                    overflow: auto;
+                    border-radius: 0.3em;
+                }
+
+                :not(pre)>code[class*="language-"],
+                pre[class*="language-"] {
+                    background: #272822;
+                }
+
+                :not(pre)>code[class*="language-"] {
+                    padding: .1em;
+                    border-radius: .3em;
+                }
+
+                .token.comment,
+                .token.prolog,
+                .token.doctype,
+                .token.cdata {
+                    color: #778090;
+                }
+
+                .token.punctuation {
+                    color: #F8F8F2;
+                }
+
+                .namespace {
+                    opacity: .7;
+                }
+
+                .token.property,
+                .token.tag,
+                .token.constant,
+                .token.symbol,
+                .token.deleted {
+                    color: #F92672;
+                }
+
+                .token.boolean,
+                .token.number {
+                    color: #AE81FF;
+                }
+
+                .token.selector,
+                .token.attr-name,
+                .token.string,
+                .token.char,
+                .token.builtin,
+                .token.inserted {
+                    color: #A6E22E;
+                }
+
+                .token.operator,
+                .token.entity,
+                .token.url,
+                .language-css .token.string,
+                .style .token.string,
+                .token.variable {
+                    color: #F8F8F2;
+                }
+
+                .token.atrule,
+                .token.attr-value,
+                .token.function {
+                    color: #E6DB74;
+                }
+
+                .token.keyword {
+                    color: #F92672;
+                }
+
+                .token.regex,
+                .token.important {
+                    color: #FD971F;
+                }
+
+                .token.important,
+                .token.bold {
+                    font-weight: bold;
+                }
+
+                .token.italic {
+                    font-style: italic;
+                }
+
+                .token.entity {
+                    cursor: help;
+                }
+            </style>
